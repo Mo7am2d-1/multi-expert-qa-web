@@ -22,13 +22,7 @@ This is the "anyone can open it from a link" companion to [multi-expert-qa](http
 
 ## Screenshots
 
-Arabic (default, RTL):
-
-![Arabic answer](docs/demo-ar.png)
-
-English (language toggle):
-
-![English answer](docs/demo-en.png)
+Phone-viewport screenshots of the live page are in [`docs/`](docs/) in the source zip: `demo-ar.png` (Arabic, RTL, World Bank answer), `demo-en.png` (English, Wikipedia answer) and `demo-ar-wikipedia.png` (Arabic Wikipedia answer). Both were taken on the deployed page at https://mo7am2d-1.github.io/multi-expert-qa-web/ .
 
 ## Every source was tested from a browser before it was used
 
